@@ -1,48 +1,49 @@
-# Subhojit Sarkar — Portfolio
+# Subhojit Sarkar
 
-A static website: plain HTML, CSS and JavaScript. No build step, no dependencies.
+**Data Science Undergraduate · Python · SQL · FastAPI**
 
-## Run locally
+Kolkata, West Bengal — 700074 · +91 62915 54479 · subojitsarkar9470@gmail.com
+Live project: [salary-calc-k2d0.onrender.com](https://salary-calc-k2d0.onrender.com/salary-calculator)
 
-Easiest: double-click `index.html`.
+---
 
-Better (behaves exactly like the live site):
+## Profile
 
-    cd portfolio
-    python -m http.server 8000      # then open http://localhost:8000
+Final-year **BCA (Data Science)** student at Techno Main Salt Lake, Kolkata, who owns the whole path from raw data to shipped product: **collect** it with web scraping, **clean and query** it with Python and SQL, **serve** it through FastAPI and **present** it with plain HTML, CSS and JavaScript. Currently strengthening data science foundations and looking for data science / backend internships where the work touches real datasets and production APIs.
 
-(or `npx serve .` if you use Node)
+## Technical Skills
 
-## Deploy (free, takes about a minute)
+| Area | Skills |
+|---|---|
+| Python | Data cleaning · Automation · File & JSON handling |
+| SQL | Joins · Aggregation · Schema design |
+| FastAPI | REST endpoints · Pydantic models · Deployment |
+| Web scraping | Requests · Parsing · Data pipelines |
+| Front end | HTML & CSS (responsive, flexbox / grid, animation) · JavaScript |
 
-Upload this folder as-is — the site root is the folder that contains `index.html`.
+## Projects
 
-- **Netlify** – app.netlify.com/drop → drag the folder onto the page.
-- **Vercel** – `npm i -g vercel`, then run `vercel` inside the folder (framework: "Other").
-- **Cloudflare Pages** – Create project → Direct upload → select the folder.
-- **GitHub Pages** – push the folder to a repo → Settings → Pages → deploy from `main` / root.
+### Salary Calculator — Live Web App
+*Python · FastAPI · HTML · CSS · JavaScript — Deployed on Render*
 
-## What's inside
+- Built a deployed calculator that takes a CTC figure and breaks it down into an in-hand salary estimate — live at [salary-calc-k2d0.onrender.com/salary-calculator](https://salary-calc-k2d0.onrender.com/salary-calculator).
+- Implemented the salary logic in a Python / FastAPI service behind a REST endpoint.
+- Built a responsive, dependency-free front end in plain HTML, CSS and JavaScript with instant results.
+- Deployed and hosted the app end to end — request, compute, render.
 
-    index.html                         the whole site (styles + scripts inline)
-    assets/
-      Subhojit-Sarkar-Resume.pdf       opened by the "Resume" buttons, downloaded by "Download Résumé"
-      Subhojit-Sarkar-Resume.png       PNG version of the résumé
-      aws-cloud-foundations-certificate.pdf   opens when the AWS card is clicked
-      hardware-certificate.pdf                opens when the hardware card is clicked
-      *-thumb.jpg                      previews shown on the certificate cards
-      favicon.svg
-    resume-source/resume.html          editable source of the résumé (see below)
+## Certifications
 
-## Editing
+- **AWS Cloud Foundations** — AWS Academy Graduate, Training Badge · 20 hours · Issued Oct 2025 · [credly.com/go/Tb88sFyB](https://www.credly.com/go/Tb88sFyB)
+- **Basic Concept of Computer Hardware** — Institute of Intellectual Information · iCube Learning · 3 months · Grade A · Feb 2022 · Certificate no. WB/ICUBE/2022/144
 
-- **Text / links** – edit `index.html` directly.
-- **Colours** – the light and dark themes are the two blocks of CSS variables at the top of `index.html`
-  (`:root` and `:root[data-theme="dark"]`). The animated background reads its own matching palette from the
-  `PAL` object in the script near the bottom.
-- **Intro speed** – `DUR` in the `runIntro` function (milliseconds). Click / Esc / Enter skips it.
-- **Résumé** – edit `resume-source/resume.html`, open it in Chrome, Print → "Save as PDF" (A4, margins: None,
-  Background graphics: on) and save over `assets/Subhojit-Sarkar-Resume.pdf`. For the PNG, screenshot the page.
-- **New certificate** – copy one of the `.cert` cards in `index.html`, change the text, the PDF path and the thumbnail.
+## Education
 
-Fonts (Space Grotesk, Inter, JetBrains Mono) load from Google Fonts; the site falls back to system fonts offline.
+- **Techno Main Salt Lake — Bachelor of Computer Applications (BCA)** · 2025 — Present
+  Specialising in Data Science · Final year · Kolkata
+- **Apeejay School — Higher Secondary** · 2025
+- **Howard Memorial School — Secondary** · Completed
+
+## Leadership
+
+- **Technical Head — LUMINEX** · Current
+  Production Club, Techno Main Salt Lake — leading the technical side of the college production club.
