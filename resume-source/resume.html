@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Subhojit Sarkar — Résumé</title>
+<style>
+  @page{size:A4;margin:0}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#fff}
+  body{
+    width:210mm;height:297mm;position:relative;overflow:hidden;
+    font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:10pt;line-height:1.46;color:#2a2620;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact;
+  }
+  .stripe{position:absolute;left:0;top:0;bottom:0;width:5mm;background:linear-gradient(180deg,#b3542c 0%,#9a6b1e 50%,#5f6f46 100%)}
+  .page{padding:17mm 16mm 12mm 19mm}
+  a{color:inherit;text-decoration:none}
+
+  header h1{margin:0;font-size:28pt;line-height:1.05;font-weight:700;letter-spacing:-.02em;color:#1d1914}
+  header .role{margin-top:5px;font-size:8.2pt;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#a24a22}
+  .contact{display:flex;flex-wrap:wrap;gap:3px 16px;margin-top:9px;padding-bottom:10px;border-bottom:1px solid #e3dccf;font-size:8.6pt;color:#4a4237}
+  .contact b{font-weight:600;color:#25201a}
+  .contact a.u{color:#8a3f21}
+
+  section{margin-top:17px}
+  h2{
+    display:flex;align-items:center;gap:8px;margin:0 0 8px;
+    font-size:8pt;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#a24a22;
+  }
+  h2::after{content:"";flex:1;height:1px;background:#e3dccf}
+
+  p{margin:0}
+  .summary{font-size:10pt;color:#3a342b}
+  .summary b{color:#1d1914;font-weight:600}
+
+  .skills{display:grid;grid-template-columns:27mm 1fr;gap:7px 10px;font-size:9.6pt}
+  .skills dt{font-size:7.3pt;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7b7061;padding-top:1.5px}
+  .skills dd{margin:0;color:#2a2620}
+  .skills dd span{display:inline-block;margin-right:11px}
+  .skills dd em{font-style:normal;color:#7b7061;font-size:8.2pt}
+
+  .item{margin-top:10px}
+  .item:first-of-type{margin-top:0}
+  .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .row h3{margin:0;font-size:10.8pt;font-weight:600;color:#1d1914}
+  .row .when{flex:none;font-size:7.8pt;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#7b7061}
+  .sub{font-size:8.7pt;color:#8a3f21;font-weight:500;margin-top:1px}
+  ul{margin:4px 0 0;padding:0;list-style:none}
+  li{position:relative;padding-left:11px;margin-top:3px;color:#3a342b}
+  li::before{content:"";position:absolute;left:0;top:.62em;width:4px;height:4px;border-radius:1px;background:#b3542c}
+  .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+  .tags span{font-size:7.4pt;color:#5f5546;border:1px solid #e3dccf;background:#faf6ee;border-radius:4px;padding:1px 6px}
+
+  .certs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .cert h3{margin:0;font-size:10.2pt;font-weight:600;color:#1d1914}
+  .cert p{font-size:9pt;color:#4a4237;margin-top:1px}
+  .cert .meta{font-size:8pt;color:#7b7061;margin-top:2px}
+  .cert a{color:#8a3f21}
+
+  .edu .item{margin-top:9px}
+  .edu .item:first-child{margin-top:0}
+  .edu p.note{font-size:8.7pt;color:#4a4237;margin-top:1px}
+
+  footer{position:absolute;left:19mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;
+    font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:#a59b8a;border-top:1px solid #eee7da;padding-top:5px}
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+<div class="page">
+
+  <header>
+    <h1>Subhojit Sarkar</h1>
+    <div class="role">Data Science Undergraduate &nbsp;·&nbsp; Python &nbsp;·&nbsp; SQL &nbsp;·&nbsp; FastAPI</div>
+    <div class="contact">
+      <span>Kolkata, West Bengal — 700074</span>
+      <a href="tel:+916291554479"><b>+91 62915 54479</b></a>
+      <a href="mailto:subojitsarkar9470@gmail.com"><b>subojitsarkar9470@gmail.com</b></a>
+      <a class="u" href="https://salary-calc-k2d0.onrender.com/salary-calculator">Live project: salary-calc-k2d0.onrender.com</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p class="summary">
+      Final-year <b>BCA (Data Science)</b> student at Techno Main Salt Lake, Kolkata, who owns the whole path from raw data
+      to shipped product: <b>collect</b> it with web scraping, <b>clean and query</b> it with Python and SQL,
+      <b>serve</b> it through FastAPI and <b>present</b> it with plain HTML, CSS and JavaScript. Currently strengthening
+      data science foundations and looking for data science / backend internships where the work touches real datasets
+      and production APIs.
+    </p>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <dl class="skills" style="margin:0">
+      <dt>Python</dt>
+      <dd><span>Data cleaning</span><span>Automation</span><span>File &amp; JSON handling</span></dd>
+      <dt>SQL</dt>
+      <dd><span>Joins</span><span>Aggregation</span><span>Schema design</span></dd>
+      <dt>FastAPI</dt>
+      <dd><span>REST endpoints</span><span>Pydantic models</span><span>Deployment</span></dd>
+      <dt>Web scraping</dt>
+      <dd><span>Requests</span><span>Parsing</span><span>Data pipelines</span></dd>
+      <dt>Front end</dt>
+      <dd><span>HTML &amp; CSS (responsive, flexbox / grid, animation)</span><span>JavaScript</span></dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <div class="row"><h3>Salary Calculator — Live Web App</h3><span class="when">Deployed on Render</span></div>
+      <div class="sub">Python · FastAPI · HTML · CSS · JavaScript</div>
+      <ul>
+        <li>Built a deployed calculator that takes a CTC figure and breaks it down into an in-hand salary estimate — live at
+          <a style="color:#8a3f21" href="https://salary-calc-k2d0.onrender.com/salary-calculator">salary-calc-k2d0.onrender.com/salary-calculator</a>.</li>
+        <li>Implemented the salary logic in a Python / FastAPI service behind a REST endpoint.</li>
+        <li>Built a responsive, dependency-free front end in plain HTML, CSS and JavaScript with instant results.</li>
+        <li>Deployed and hosted the app end to end — request, compute, render.</li>
+      </ul>
+      <div class="tags"><span>python</span><span>fastapi</span><span>html</span><span>css</span><span>javascript</span><span>render</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <div class="certs">
+      <div class="cert">
+        <h3>AWS Cloud Foundations</h3>
+        <p>AWS Academy Graduate — Training Badge</p>
+        <p class="meta">20 hours · Issued Oct 2025</p>
+        <p class="meta"><a href="https://www.credly.com/go/Tb88sFyB">credly.com/go/Tb88sFyB</a></p>
+      </div>
+      <div class="cert">
+        <h3>Basic Concept of Computer Hardware</h3>
+        <p>Institute of Intellectual Information · iCube Learning</p>
+        <p class="meta">3 months · Grade A · Feb 2022</p>
+        <p class="meta">Certificate no. WB/ICUBE/2022/144</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="edu">
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row"><h3>Techno Main Salt Lake — Bachelor of Computer Applications (BCA)</h3><span class="when">2025 — Present</span></div>
+      <p class="note">Specialising in Data Science · Final year · Kolkata</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Apeejay School — Higher Secondary</h3><span class="when">2025</span></div>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Howard Memorial School — Secondary</h3><span class="when">Completed</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Leadership</h2>
+    <div class="item">
+      <div class="row"><h3>Technical Head — LUMINEX</h3><span class="when">Current</span></div>
+      <p class="note" style="font-size:8.7pt;color:#4a4237;margin-top:1px">Production Club, Techno Main Salt Lake — leading the technical side of the college production club.</p>
+    </div>
+  </section>
+
+</div>
+<footer><span>Subhojit Sarkar · Résumé</span><span>Kolkata, India</span></footer>
+</body>
+</html>
